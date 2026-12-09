@@ -14,5 +14,27 @@
   "watermark": "@kristinmarin",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a crisp, appreciative, lively woman's voice with satisfying storytelling energy describing a vintage restoration:"
+  "style": "Read aloud in a crisp, appreciative, lively woman's voice with satisfying storytelling energy describing a vintage restoration:",
+  "visual": {
+    "style_label": "Navy Pill Box \u2022 Liberation Sans Amber (Lower)",
+    "caption_mode": "pill_box",
+    "font_name": "Liberation Sans",
+    "font_size": 50,
+    "primary_color": "&H00F2F2F2&",
+    "highlight_color": "&H0040C4FF&",
+    "box_color": "&H66261408&",
+    "bold": true,
+    "italic": false,
+    "alignment": 2,
+    "margin_v": 360,
+    "margin_lr": 90,
+    "text_case": "sentence",
+    "words_per_chunk": 4,
+    "max_chars": 28,
+    "watermark": "Kristin Marin",
+    "wm_align": 7,
+    "wm_margin_v": 125,
+    "wm_margin_lr": 55,
+    "wm_size": 28
+  }
 }
